@@ -2,9 +2,9 @@
 
 > **Scalable. Engineered.** An immersive, 3D personal portfolio built with Three.js and WebGL, paired with a fast, accessible project index.
 
-<!-- Add your deployed URL here, e.g. **Live site:** https://your-site.netlify.app -->
+**Live site:** https://mohd-zamaan-akhtar.netlify.app/
 
-I'm a Computer Science undergraduate and full-stack software engineer who enjoys data structures, algorithms, scalable backends, and interactive web experiences. This repository contains the source for my personal portfolio: a 3D "sanctuary" landing page, a browsable 3D project library, and a plain, lightweight project index.
+I'm a Computer Science undergraduate and full-stack software engineer building distributed backend systems, Model Context Protocol (MCP) infrastructure, Solidity smart contracts, and 3D WebGL digital twins. This repository contains the source for my personal portfolio: a 3D "sanctuary" landing page, a browsable 3D project library, and a plain, lightweight project index.
 
 ---
 
@@ -21,17 +21,19 @@ I'm a Computer Science undergraduate and full-stack software engineer who enjoys
 
 ## Featured Projects
 
-All seven projects are defined in [`projects.json`](./projects.json).
+All nine flagship projects are defined in [`projects.json`](./projects.json).
 
 | # | Project | Focus | Stack |
 |---|---------|-------|-------|
-| 01 | **DSA Visualizer** | Interactive sorting algorithms and data structures with step-by-step state inspection | React.js, CSS3, JavaScript |
-| 02 | **IoT Smart Governance** | AI-integrated municipal monitoring, telemetry ingestion, automated reporting | Express.js, Node.js, AI, IoT, Cloud |
-| 03 | **Developer Portfolio** | This site: custom GLSL shaders, scroll-driven camera, tactile 3D field guides | Three.js, WebGL, CSS3, Git |
-| 04 | **Cognifyz Engineering Suite** | Software modules built during a competitive engineering internship | Java, JavaScript, OOP, REST APIs |
-| 05 | **Java Full Stack Enterprise** | Backend API integration, structured debugging, modular UI | Java, Spring Boot, REST APIs, SQL |
-| 06 | **Hackathon Innovation Platform** | Top 36 finalist out of 1,600+ teams in Metamorph 2.0; Smart India Hackathon nominee | Full Stack, AI, C++, Cloud |
-| 07 | **Algorithmic Engine & DSA** | Daily problem solving in C++ and Java | C++, Java, Algorithms, LeetCode |
+| 01 | **TerraWaltz** | Dual-band (L/S) SAR fusion & InSAR telemetry engine with a 3D WebGL orbital twin (NASA Space Apps 2026) | TypeScript, React, Three.js, WebGL |
+| 02 | **DeskSpot 4D** | 4D campus spatial digital twin with 24h predictive rush scrubbing & DynamoDB TTL seat holds | Three.js, Python 3.12, AWS Lambda, DynamoDB |
+| 03 | **BharosaPay** | Tripartite NPCI UPI 2.0 delivery escrow & SHA-256 cryptographic doorstep payout protocol | React 19, Vite, Express 5, UPI 2.0, SHA-256 |
+| 04 | **BlockLand** | Decentralized land registry with Solidity `^0.8.24` ERC-721 contracts & PostgreSQL/Prisma API | Solidity, Hardhat, Next.js, Prisma, Docker |
+| 05 | **Alexa+ Climate MCP Server** | Official Model Context Protocol server over HTTP/SSE (Amazon Developer Hackathon 2026, 10/10 suites) | TypeScript, Node.js, MCP SDK, Net.Socket |
+| 06 | **TrueForge Coding Agent** | Editor-native VS Code AI agent with built-in MCP tools, 8K context engine & reversible diff undo | TypeScript, VS Code API, MCP SDK, Python |
+| 07 | **GD-IPCA PayPal Copilot** | Gemini AI intent-to-portfolio compiler with 5,000-path Monte Carlo simulation & PayPal REST APIs | Python, FastAPI, Gemini AI, PayPal REST, Vite |
+| 08 | **ChikitsaKendra AI** | Zero-trust clinical intake platform with AES-256-GCM encrypted PII & WebSocket audio streaming | Node.js, Express, MySQL, WebSockets, AES-256 |
+| 09 | **RoadGuard** | Municipal road-damage dispatch with live fleet GPS tracking, Socket.IO & Leaflet spatial heatmaps | React.js, Vite, Express, Firestore, Leaflet |
 
 ---
 
@@ -77,8 +79,8 @@ The site is fully static, but it loads `projects.json` with `fetch` and uses ES 
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/zamaan-ai/portfolio.git
-cd portfolio
+git clone https://github.com/zamaan-ai/zamaan-portfolio.git
+cd zamaan-portfolio
 
 # 2. Start any static server, for example:
 python3 -m http.server 8000
@@ -137,7 +139,8 @@ Any modern browser with WebGL and ES module support (current Chrome, Edge, Firef
 
 - **Email:** [akhtarzamaan997@gmail.com](mailto:akhtarzamaan997@gmail.com)
 - **GitHub:** [github.com/zamaan-ai](https://github.com/zamaan-ai)
-- **LinkedIn:** [linkedin.com/in/mohd-zamaan-akhtar](https://www.linkedin.com/in/mohd-zamaan-akhtar)
+- **LinkedIn:** [linkedin.com/in/mohd-zamaan-akhtar](https://www.linkedin.com/in/mohd-zamaan-akhtar/)
+- **LeetCode:** [leetcode.com/u/zamaan-akhtar](https://leetcode.com/u/zamaan-akhtar/)
 
 I'm open to software engineering roles, full-stack opportunities, and conversations about scalable systems and algorithms.
 

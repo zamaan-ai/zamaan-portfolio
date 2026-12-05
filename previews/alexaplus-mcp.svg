@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650">
+  <defs>
+    <linearGradient id="mcp-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#091417"/>
+      <stop offset="100%" stop-color="#11262b"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="650" fill="url(#mcp-bg)"/>
+  <g font-family="'Onest', -apple-system, sans-serif" fill="#e6e9ee">
+    <text x="60" y="68" font-size="20" font-weight="600" letter-spacing="4" fill="#2dd4bf">ALEXA+ CLIMATE MCP SERVER</text>
+    <text x="60" y="102" font-size="13" font-weight="400" fill="#8bb0b5" letter-spacing="1.5">MODEL CONTEXT PROTOCOL · STREAMABLE HTTP / SSE · AMAZON HACKATHON 2026</text>
+
+    <rect x="52" y="140" width="796" height="450" rx="14" fill="#0b1a1e" stroke="#1c4a52" stroke-width="1.5"/>
+    <rect x="52" y="140" width="796" height="52" rx="14" fill="#102930"/>
+    <circle cx="82" cy="166" r="6" fill="#ef4444"/>
+    <circle cx="102" cy="166" r="6" fill="#f59e0b"/>
+    <circle cx="122" cy="166" r="6" fill="#10b981"/>
+    <text x="156" y="171" font-size="13" font-weight="500" fill="#ccfbf1">MCP Transport Active — 5 Autonomous Agent Tools · Non-Blocking TCP</text>
+    <rect x="700" y="152" width="126" height="28" rx="6" fill="#065f46" stroke="#34d399" stroke-width="1"/>
+    <text x="763" y="171" font-size="12" font-weight="600" fill="#6ee7b7" text-anchor="middle">10/10 Suites Pass</text>
+
+    <!-- Tool Grid -->
+    <rect x="80" y="218" width="235" height="128" rx="10" fill="#122c33" stroke="#225863"/>
+    <text x="100" y="250" font-size="12" font-weight="600" fill="#2dd4bf">TOOL 01 · TELEMETRY</text>
+    <text x="100" y="280" font-size="16" font-weight="700" fill="#f8fafc">Open-Meteo Stream</text>
+    <text x="100" y="310" font-size="12" fill="#94b8bd">Live solar irradiance, ambient</text>
+    <text x="100" y="328" font-size="12" fill="#94b8bd">thermal load &amp; forecast vectors</text>
+
+    <rect x="333" y="218" width="235" height="128" rx="10" fill="#122c33" stroke="#225863"/>
+    <text x="353" y="250" font-size="12" font-weight="600" fill="#2dd4bf">TOOL 02 · DISPLAY</text>
+    <text x="353" y="280" font-size="16" font-weight="700" fill="#f8fafc">Fire TV SMPTE D65</text>
+    <text x="353" y="310" font-size="12" fill="#94b8bd">Dynamic display calibration</text>
+    <text x="353" y="328" font-size="12" fill="#94b8bd">matched to ambient lighting</text>
+
+    <rect x="586" y="218" width="238" height="128" rx="10" fill="#122c33" stroke="#225863"/>
+    <text x="606" y="250" font-size="12" font-weight="600" fill="#2dd4bf">TOOL 03 · HARDWARE</text>
+    <text x="606" y="280" font-size="16" font-weight="700" fill="#f8fafc">Net.Socket Probe</text>
+    <text x="606" y="310" font-size="12" fill="#94b8bd">Raw non-blocking TCP socket</text>
+    <text x="606" y="328" font-size="12" fill="#94b8bd">local subnet device verification</text>
+
+    <!-- Bottom console panel -->
+    <rect x="80" y="368" width="744" height="145" rx="10" fill="#071215" stroke="#1c4a52"/>
+    <text x="102" y="400" font-size="12" font-weight="600" fill="#34d399">$ mcp-verify --transport streamable-http --sse</text>
+    <text x="102" y="428" font-size="12" fill="#cbd5e1">[OK] Streamable HTTP /mcp handshake verified (0ms drift)</text>
+    <text x="102" y="454" font-size="12" fill="#cbd5e1">[OK] Grid power load evaluation &amp; climate rule orchestration</text>
+    <text x="102" y="480" font-size="12" fill="#5eead4">[PASS] 10 / 10 autonomous MCP verification suites completed</text>
+
+    <text x="80" y="556" font-size="13" fill="#64748b">TypeScript · Node.js · MCP SDK · Express · Streamable HTTP/SSE · Net.Socket</text>
+  </g>
+</svg>

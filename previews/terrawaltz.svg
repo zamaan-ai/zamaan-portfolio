@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650">
+  <defs>
+    <linearGradient id="tw-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07111e"/>
+      <stop offset="100%" stop-color="#0d1e33"/>
+    </linearGradient>
+    <radialGradient id="globe-grad" cx="42%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#1e4d7b"/>
+      <stop offset="55%" stop-color="#0e2a4a"/>
+      <stop offset="100%" stop-color="#061224"/>
+    </radialGradient>
+    <linearGradient id="sar-beam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="650" fill="url(#tw-bg)"/>
+  <g font-family="'Onest', -apple-system, sans-serif" fill="#e6e9ee">
+    <text x="60" y="68" font-size="20" font-weight="600" letter-spacing="4" fill="#38bdf8">TERRAWALTZ · NISAR SAR</text>
+    <text x="60" y="102" font-size="13" font-weight="400" fill="#8ea4be" letter-spacing="1.5">DUAL-BAND L/S INSAR TELEMETRY &amp; 3D WEBGL ORBITAL DIGITAL TWIN</text>
+
+    <rect x="52" y="140" width="796" height="450" rx="14" fill="#091728" stroke="#1e3c5c" stroke-width="1.5"/>
+    <rect x="52" y="140" width="796" height="52" rx="14" fill="#0f233b"/>
+    <circle cx="82" cy="166" r="6" fill="#ef4444"/>
+    <circle cx="102" cy="166" r="6" fill="#f59e0b"/>
+    <circle cx="122" cy="166" r="6" fill="#10b981"/>
+    <text x="156" y="171" font-size="13" font-weight="500" fill="#e2e8f0">NASA Space Apps 2026 — Sub-Canopy Phase Coherence Pass</text>
+    <rect x="690" y="152" width="136" height="28" rx="6" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1"/>
+    <text x="758" y="171" font-size="12" font-weight="600" fill="#38bdf8" text-anchor="middle">100% Vectors OK</text>
+
+    <!-- 3D Orbital Twin Viewport -->
+    <rect x="76" y="214" width="490" height="310" rx="10" fill="#050d18" stroke="#193350"/>
+    <!-- Subtle grid -->
+    <g stroke="#122742" stroke-width="1">
+      <line x1="76" y1="276" x2="566" y2="276"/>
+      <line x1="76" y1="338" x2="566" y2="338"/>
+      <line x1="76" y1="400" x2="566" y2="400"/>
+      <line x1="76" y1="462" x2="566" y2="462"/>
+      <line x1="174" y1="214" x2="174" y2="524"/>
+      <line x1="272" y1="214" x2="272" y2="524"/>
+      <line x1="370" y1="214" x2="370" y2="524"/>
+      <line x1="468" y1="214" x2="468" y2="524"/>
+    </g>
+
+    <!-- Orbital ring -->
+    <ellipse cx="320" cy="372" rx="175" ry="62" transform="rotate(-22 320 372)" fill="none" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <!-- Globe -->
+    <circle cx="320" cy="372" r="98" fill="url(#globe-grad)" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5"/>
+    <!-- Deformation / Flood Coherence Zones -->
+    <ellipse cx="305" cy="360" rx="34" ry="22" fill="#10b981" fill-opacity="0.32" stroke="#34d399" stroke-width="1.2"/>
+    <ellipse cx="352" cy="395" rx="22" ry="14" fill="#f59e0b" fill-opacity="0.3" stroke="#fbbf24" stroke-width="1.2"/>
+    <!-- Radar Swath Beam -->
+    <polygon points="442,272 288,348 338,386" fill="url(#sar-beam)"/>
+    <!-- NISAR Satellite node -->
+    <rect x="434" y="264" width="16" height="16" rx="3" fill="#38bdf8"/>
+    <line x1="414" y1="272" x2="470" y2="272" stroke="#93c5fd" stroke-width="3"/>
+    <text x="454" y="254" font-size="11" font-weight="600" fill="#7dd3fc">NISAR L/S-BAND</text>
+    <text x="96" y="504" font-size="11" fill="#64748b">Three.js WebGL · Cloud-Penetrating Sub-Canopy Coherence</text>
+
+    <!-- Right telemetry panel -->
+    <rect x="586" y="214" width="238" height="310" rx="10" fill="#0d1e33" stroke="#1e3c5c"/>
+    <text x="606" y="246" font-size="11" font-weight="600" fill="#8ea4be" letter-spacing="1.2">RADAR FUSION</text>
+    <text x="606" y="274" font-size="18" font-weight="700" fill="#38bdf8">L-Band + S-Band</text>
+
+    <text x="606" y="314" font-size="11" font-weight="600" fill="#8ea4be" letter-spacing="1.2">PHASE COHERENCE</text>
+    <text x="606" y="342" font-size="18" font-weight="700" fill="#34d399">γ = 0.94 Tracking</text>
+
+    <text x="606" y="382" font-size="11" font-weight="600" fill="#8ea4be" letter-spacing="1.2">CLOUD OCCLUSION</text>
+    <text x="606" y="410" font-size="17" font-weight="600" fill="#e2e8f0">0% Optical Blindness</text>
+
+    <text x="606" y="450" font-size="11" font-weight="600" fill="#8ea4be" letter-spacing="1.2">DISPLACEMENT</text>
+    <text x="606" y="478" font-size="17" font-weight="600" fill="#fbbf24">±2.4 mm Surface</text>
+
+    <text x="76" y="562" font-size="13" fill="#64748b">TypeScript · React · Three.js · WebGL · InSAR Signal Processing</text>
+  </g>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650">
+  <defs>
+    <linearGradient id="bl-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b101d"/>
+      <stop offset="100%" stop-color="#171e30"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="650" fill="url(#bl-bg)"/>
+  <g font-family="'Onest', -apple-system, sans-serif" fill="#e6e9ee">
+    <text x="60" y="68" font-size="20" font-weight="600" letter-spacing="4" fill="#d9a86d">BLOCKLAND · ERC-721 REGISTRY</text>
+    <text x="60" y="102" font-size="13" font-weight="400" fill="#9ca8bf" letter-spacing="1.5">DECENTRALIZED LAND REGISTRY SMART CONTRACTS &amp; FULL-STACK MONOREPO</text>
+
+    <rect x="52" y="140" width="796" height="450" rx="14" fill="#111726" stroke="#2c3752" stroke-width="1.5"/>
+    <rect x="52" y="140" width="796" height="52" rx="14" fill="#182136"/>
+    <circle cx="82" cy="166" r="6" fill="#ef4444"/>
+    <circle cx="102" cy="166" r="6" fill="#f59e0b"/>
+    <circle cx="122" cy="166" r="6" fill="#10b981"/>
+    <text x="156" y="171" font-size="13" font-weight="500" fill="#e2e8f0">LandRegistry.sol — Solidity ^0.8.24 · Hardhat + OpenZeppelin</text>
+    <rect x="698" y="152" width="128" height="28" rx="6" fill="#2a2115" stroke="#d9a86d" stroke-width="1"/>
+    <text x="762" y="171" font-size="12" font-weight="600" fill="#d9a86d" text-anchor="middle">ERC-721 Verified</text>
+
+    <!-- Contract state machine -->
+    <rect x="80" y="218" width="225" height="295" rx="10" fill="#161f33" stroke="#313f5e"/>
+    <text x="100" y="250" font-size="12" font-weight="600" fill="#d9a86d" letter-spacing="1">ON-CHAIN CONTRACT</text>
+    <text x="100" y="280" font-size="16" font-weight="700" fill="#f8fafc">LandRegistry.sol</text>
+    <rect x="100" y="302" width="185" height="36" rx="6" fill="#1f2c47"/>
+    <text x="114" y="325" font-size="12" fill="#93c5fd">GOVERNMENT_ROLE</text>
+    <rect x="100" y="350" width="185" height="36" rx="6" fill="#1f2c47"/>
+    <text x="114" y="373" font-size="12" fill="#34d399">registerParcel() + IPFS</text>
+    <rect x="100" y="398" width="185" height="36" rx="6" fill="#1f2c47"/>
+    <text x="114" y="421" font-size="12" fill="#fbbf24">lockSale() → settleSale()</text>
+    <text x="100" y="472" font-size="11" fill="#94a3b8">SHA-256 Document Hash</text>
+    <text x="100" y="492" font-size="11" fill="#94a3b8">Anti-Double-Sale State Lock</text>
+
+    <line x1="305" y1="365" x2="339" y2="365" stroke="#d9a86d" stroke-width="2" stroke-dasharray="4 4"/>
+    <polygon points="339,360 349,365 339,370" fill="#d9a86d"/>
+
+    <!-- Backend API -->
+    <rect x="351" y="218" width="225" height="295" rx="10" fill="#161f33" stroke="#313f5e"/>
+    <text x="371" y="250" font-size="12" font-weight="600" fill="#38bdf8" letter-spacing="1">BACKEND &amp; DATA</text>
+    <text x="371" y="280" font-size="16" font-weight="700" fill="#f8fafc">Express + Prisma</text>
+    <rect x="371" y="302" width="185" height="36" rx="6" fill="#1f2c47"/>
+    <text x="385" y="325" font-size="12" fill="#e2e8f0">PostgreSQL + Redis</text>
+    <rect x="371" y="350" width="185" height="36" rx="6" fill="#1f2c47"/>
+    <text x="385" y="373" font-size="12" fill="#e2e8f0">RBAC Title Transfers</text>
+    <rect x="371" y="398" width="185" height="36" rx="6" fill="#1f2c47"/>
+    <text x="385" y="421" font-size="12" fill="#e2e8f0">Fractional Deed Ledger</text>
+    <text x="371" y="472" font-size="11" fill="#94a3b8">Swagger OpenAPI /api/v1</text>
+    <text x="371" y="492" font-size="11" fill="#94a3b8">Docker Compose Stack</text>
+
+    <line x1="576" y1="365" x2="610" y2="365" stroke="#d9a86d" stroke-width="2" stroke-dasharray="4 4"/>
+    <polygon points="610,360 620,365 610,370" fill="#d9a86d"/>
+
+    <!-- Frontend -->
+    <rect x="622" y="218" width="202" height="295" rx="10" fill="#161f33" stroke="#313f5e"/>
+    <text x="642" y="250" font-size="12" font-weight="600" fill="#34d399" letter-spacing="1">WEB CLIENT</text>
+    <text x="642" y="280" font-size="16" font-weight="700" fill="#f8fafc">Next.js Router</text>
+    <rect x="642" y="302" width="162" height="36" rx="6" fill="#1f2c47"/>
+    <text x="656" y="325" font-size="12" fill="#e2e8f0">Parcel Discovery</text>
+    <rect x="642" y="350" width="162" height="36" rx="6" fill="#1f2c47"/>
+    <text x="656" y="373" font-size="12" fill="#e2e8f0">Title Verification</text>
+    <rect x="642" y="398" width="162" height="36" rx="6" fill="#1f2c47"/>
+    <text x="656" y="421" font-size="12" fill="#e2e8f0">Escrow Settlement</text>
+    <text x="642" y="472" font-size="11" fill="#94a3b8">USER · GOV · ADMIN</text>
+    <text x="642" y="492" font-size="11" fill="#94a3b8">Immutable Audit Trail</text>
+
+    <text x="80" y="556" font-size="13" fill="#64748b">Solidity ^0.8.24 · Hardhat · Next.js · TypeScript · Prisma · PostgreSQL · Docker</text>
+  </g>
+</svg>
