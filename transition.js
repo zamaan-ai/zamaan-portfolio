@@ -14,7 +14,7 @@
     event.preventDefault();if(active)return;active=true;
     const reverse=link.hasAttribute('data-home');
     const overlay=document.createElement('div');overlay.className='portal-transition'+(reverse?' reverse':'');overlay.setAttribute('role','dialog');overlay.setAttribute('aria-modal','true');overlay.setAttribute('aria-label',reverse?'Returning home':'Entering the project library');
-    overlay.innerHTML='<div class="portal-object" aria-hidden="true"><div class="portal-book"><span>Y / A</span><i></i><b>COLLECTED<br>WORKS</b></div></div><div class="portal-caption"><small>'+ (reverse?'Back to the world':'Into the collection') +'</small></div><button class="portal-skip">Skip transition</button>';
+    overlay.innerHTML='<div class="portal-object" aria-hidden="true"><div class="portal-book"><span>M / Z</span><i></i><b>COLLECTED<br>WORKS</b></div></div><div class="portal-caption"><small>'+ (reverse?'Back to the world':'Into the collection') +'</small></div><button class="portal-skip">Skip transition</button>';
     document.body.append(overlay);
     let finished=false;
     const finish=()=>{if(finished)return;finished=true;try{sessionStorage.setItem('portfolio-crossing',String(Date.now()))}catch{} location.assign(link.href)};
