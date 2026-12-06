@@ -173,7 +173,7 @@ h1,h2,h3{ font-weight:400; margin:0; letter-spacing:-.005em; }
 .hero-top .eyebrow .dot{ width:5px; height:5px; border-radius:50%; background:var(--vermilion); box-shadow:0 0 10px var(--vermilion); }
 .hero h1{ margin-bottom:18px; }
 .hero-sub{ max-width:322px; text-shadow:0 1px 26px rgba(3,6,8,.95); }
-.hero-spacer{ flex:1 1 auto; min-height:clamp(140px,26vh,300px); }
+.hero-spacer{ flex:1 1 auto; min-height:clamp(24px,5vh,96px); }
 .hero-foot{ padding-bottom:clamp(22px,4.2vh,42px); position:relative; z-index:2; }
 .hero-cue{ display:flex; align-items:center; justify-content:flex-end; gap:12px; margin-bottom:14px;
   font-size:9px; letter-spacing:.3em; text-transform:uppercase; color:var(--muted); }
@@ -228,26 +228,20 @@ h1,h2,h3{ font-weight:400; margin:0; letter-spacing:-.005em; }
 @keyframes cue{ 0%{transform:scaleX(0)} 42%{transform:scaleX(1)} 100%{transform:scaleX(1) translateX(100%)} }
 
 /* ============================================================= sections */
-.sec{ position:relative; padding:clamp(88px,15vh,190px) var(--pad); }
+.sec{ position:relative; padding:clamp(56px,8.5vh,108px) var(--pad); }
 .sec::before{
-  content:''; position:absolute; inset:-22% -4%; z-index:-1; pointer-events:none;
+  content:''; position:absolute; inset:-14% -4%; z-index:-1; pointer-events:none;
   background:radial-gradient(110% 62% at 30% 50%, rgba(4,7,10,.88), rgba(4,7,10,.62) 42%, rgba(4,7,10,.18) 74%, rgba(4,7,10,0));
-  /* A chapter's scrim is there to hold its own copy off the sanctuary, and it
-     is inset -22% so its edges never land as a seam. That overshoot, plus the
-     section's top padding, means it was washing most of a screen of scene
-     above the chapter — the frame stayed masked long after the hero had let
-     go of it. The mask takes the top of it back off: nothing at the very top,
-     full strength by the time the chapter's own first line arrives. */
-  -webkit-mask-image:linear-gradient(transparent, #000 44%);
-          mask-image:linear-gradient(transparent, #000 44%);
+  -webkit-mask-image:linear-gradient(transparent, #000 32%);
+          mask-image:linear-gradient(transparent, #000 32%);
 }
 #pathways::before{ background:radial-gradient(108% 64% at 50% 50%, rgba(4,7,10,.70), rgba(4,7,10,.44) 50%, rgba(4,7,10,0)); }
-#eternity::before{ background:radial-gradient(82% 58% at 50% 46%, rgba(4,7,10,.26), rgba(4,7,10,.66) 56%, rgba(4,7,10,.90) 82%, rgba(4,7,10,0)); }
+#eternity::before{ background:radial-gradient(88% 64% at 50% 48%, rgba(4,7,10,.42), rgba(4,7,10,.74) 58%, rgba(4,7,10,.92) 86%, rgba(4,7,10,0)); }
 .foot::before{
   content:''; position:absolute; inset:0; z-index:-1; pointer-events:none;
   background:linear-gradient(rgba(4,7,10,.55), rgba(4,7,10,.94) 40%, rgba(4,7,10,.98));
 }
-.sec-head{ display:flex; align-items:baseline; gap:16px; margin-bottom:clamp(30px,5vh,66px); }
+.sec-head{ display:flex; align-items:baseline; gap:16px; margin-bottom:clamp(22px,3.6vh,44px); }
 .sec-head .k{ font-size:10px; font-weight:500; letter-spacing:.24em; text-transform:uppercase; color:var(--muted); }
 .sec-head .k b{ color:var(--vermilion); font-weight:500; }
 .rule{ flex:1 1 auto; height:1px; background:var(--line-soft); }
@@ -266,7 +260,7 @@ h1,h2,h3{ font-weight:400; margin:0; letter-spacing:-.005em; }
 .arrowlink:hover .ar{ background:var(--bone); border-color:var(--bone); }
 .arrowlink:hover .ar svg{ transform:translate3d(2px,-2px,0); }
 .arrowlink:hover .ar svg path{ stroke:#05070a; }
-.gate-stats{ display:flex; gap:clamp(24px,4vw,62px); margin-top:clamp(46px,8vh,96px); border-top:1px solid var(--line-soft); padding-top:24px; }
+.gate-stats{ display:flex; gap:clamp(24px,4vw,62px); margin-top:clamp(28px,4.8vh,54px); border-top:1px solid var(--line-soft); padding-top:24px; }
 .gate-stats div b{ display:block; font-size:clamp(22px,2.1vw,32px); font-weight:300; letter-spacing:-.02em; }
 .gate-stats div span{ font-size:10px; letter-spacing:.2em; text-transform:uppercase; color:var(--muted); }
 
@@ -558,7 +552,7 @@ body[data-layout-hero="b"] .hero-side{
 }
 body[data-layout-hero="b"] .hero-side .v{
   position:static; transform:none;
-  font-size:clamp(30px,3.2vw,54px); letter-spacing:.12em; color:rgba(223,231,224,.62);
+  font-size:11px; letter-spacing:.38em; color:rgba(223,231,224,.58);
 }
 
 /* — story B · spread: the title crosses two columns, the reading column is
@@ -573,19 +567,17 @@ body[data-layout-story="b"] .gate-stats{ display:grid; grid-template-columns:rep
 body[data-layout-story="b"] .gate-stats div{ min-height:108px; padding:18px; border-left:1px solid var(--line-soft); }
 body[data-layout-story="b"] .gate-stats div:last-child{ border-right:1px solid var(--line-soft); }
 
-/* — gardens B · mosaic: one immersive live window beside two stacked ones.
-     The cards stretch to their rows and the frames flex, so the two small
-     viewports meet the tall one exactly instead of drifting apart. */
+/* — gardens B · showcase: three balanced project volumes side by side */
 body[data-layout-gallery="b"] .cards{
-  grid-template-columns:minmax(0,1.55fr) minmax(260px,.75fr);
-  grid-template-rows:repeat(2,minmax(0,1fr));
-  gap:14px; align-items:stretch;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  grid-template-rows:auto;
+  gap:clamp(14px,1.8vw,24px); align-items:stretch;
 }
 body[data-layout-gallery="b"] .card{ transform:none; display:flex; flex-direction:column; min-height:0; }
-body[data-layout-gallery="b"] .card-fr{ aspect-ratio:auto; flex:1 1 auto; min-height:0; }
-body[data-layout-gallery="b"] .card:first-child{ grid-row:1 / 3; }
-body[data-layout-gallery="b"] .card:first-child .card-fr{ flex:0 0 auto; height:min(72vh,760px); }
-body[data-layout-gallery="b"] .card:not(:first-child) .card-fr{ min-height:200px; }
+body[data-layout-gallery="b"] .card-fr{ aspect-ratio:900 / 650; flex:0 0 auto; min-height:0; }
+body[data-layout-gallery="b"] .card:first-child{ grid-row:auto; }
+body[data-layout-gallery="b"] .card:first-child .card-fr{ flex:0 0 auto; height:auto; }
+body[data-layout-gallery="b"] .card:not(:first-child) .card-fr{ min-height:0; }
 
 /* — chapters B · atlas: a two-then-three plate grid instead of a syllabus.
      Number and title sit at the top of each plate, the running time drops to
@@ -596,31 +588,102 @@ body[data-layout-curriculum="b"] .cur{
   background:var(--line-soft); border:1px solid var(--line-soft);
 }
 body[data-layout-curriculum="b"] .les{
-  display:flex; flex-direction:column; align-items:flex-start; min-height:250px;
-  padding:24px; gap:14px; border:0; background:rgba(5,7,10,.84); overflow:hidden;
+  display:flex; flex-direction:column; align-items:flex-start; min-height:210px;
+  padding:22px; gap:12px; border:0; background:rgba(5,7,10,.84); overflow:hidden;
 }
 body[data-layout-curriculum="b"] .les:nth-child(-n+2){ grid-column:span 3; }
 body[data-layout-curriculum="b"] .les:nth-child(n+3){ grid-column:span 2; }
 body[data-layout-curriculum="b"] .les::before{ left:0; background:linear-gradient(145deg,rgba(224,35,28,.13),transparent 58%); }
-body[data-layout-curriculum="b"] .les:hover{ padding-left:32px; }
-body[data-layout-curriculum="b"] .les h3{ font-size:clamp(20px,2vw,30px); }
-body[data-layout-curriculum="b"] .les p{ display:block; max-width:34ch; }
+body[data-layout-curriculum="b"] .les:hover{ padding-left:30px; }
+body[data-layout-curriculum="b"] .les h3{ font-size:clamp(19px,1.85vw,27px); }
+body[data-layout-curriculum="b"] .les p{ display:block; max-width:36ch; }
 body[data-layout-curriculum="b"] .les .t{ text-align:left; margin-top:auto; }
 
-/* — closing B · gallery: the title hangs vertically on the right while the
-     chapter mark, the last line and the call to action run down the left. */
+/* — closing B · connect: horizontal editorial closing + interactive channel card */
 body[data-layout-closing="b"] .fin{
-  display:grid; grid-template-columns:minmax(260px,.7fr) minmax(0,1.3fr); grid-template-rows:auto auto auto;
-  align-content:center; align-items:end; text-align:left;
-  column-gap:clamp(40px,7vw,120px); row-gap:clamp(16px,2.6vh,30px);
+  min-height:auto; display:block; text-align:left;
 }
-body[data-layout-closing="b"] .fin .eyebrow{ grid-column:1; grid-row:1; margin:0; }
+.connect-grid{
+  display:grid; grid-template-columns:minmax(0,1.18fr) minmax(300px,.82fr);
+  gap:clamp(28px,5vw,72px); align-items:center;
+}
+.connect-lead{ display:flex; flex-direction:column; align-items:flex-start; }
+.connect-status{
+  display:inline-flex; align-items:center; gap:9px;
+  padding:6px 13px; border-radius:999px; margin-bottom:20px;
+  border:1px solid rgba(167,243,208,.24); background:rgba(12,26,24,.72);
+  font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:#b8e7d1;
+}
+.connect-status i{
+  width:6px; height:6px; border-radius:50%; background:#4ade80;
+  box-shadow:0 0 10px rgba(74,222,128,.8);
+}
 body[data-layout-closing="b"] .fin h2{
-  grid-column:2; grid-row:1 / 4; align-self:center; justify-self:end;
-  font-size:clamp(52px,6vw,82px); writing-mode:vertical-rl;
+  writing-mode:horizontal-tb; font-size:clamp(34px,4.5vw,66px);
+  line-height:1.02; letter-spacing:-.025em; max-width:14ch; margin:0;
 }
-body[data-layout-closing="b"] .fin p{ grid-column:1; grid-row:2; margin:0; }
-body[data-layout-closing="b"] .fin .cta{ grid-column:1; grid-row:3; justify-self:start; margin-top:4px; }
+body[data-layout-closing="b"] .fin .connect-lead p{
+  margin:20px 0 0; max-width:46ch;
+}
+.connect-actions{
+  display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin-top:30px;
+}
+body[data-layout-closing="b"] .fin .cta{ margin-top:0; }
+.cta-secondary{
+  display:inline-flex; align-items:center; gap:10px;
+  padding:16px 22px; border:1px solid var(--line); border-radius:100px;
+  background:rgba(8,14,22,.72); color:var(--bone);
+  font-size:11px; font-weight:500; letter-spacing:.18em; text-transform:uppercase;
+  transition:border-color .35s, background .35s, color .35s, transform .35s var(--ease-out);
+}
+.cta-secondary:hover{
+  border-color:rgba(223,231,224,.5); background:rgba(22,33,48,.85); transform:translate3d(0,-1px,0);
+}
+.cta-secondary.is-copied{
+  border-color:rgba(74,222,128,.65); color:#b8f3cf;
+}
+.connect-panel{
+  border:1px solid rgba(223,231,224,.13); border-radius:10px;
+  background:linear-gradient(180deg, rgba(8,14,22,.86), rgba(5,9,15,.92));
+  backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+  box-shadow:0 28px 60px -28px rgba(0,0,0,.9);
+  overflow:hidden;
+}
+.connect-panel-head{
+  display:flex; justify-content:space-between; align-items:center; gap:12px;
+  padding:16px 22px; border-bottom:1px solid var(--line-soft);
+  font-size:10px; letter-spacing:.2em; text-transform:uppercase; color:var(--muted);
+}
+.connect-panel-head b{ color:var(--bone-dim); font-weight:500; }
+.connect-list{ display:flex; flex-direction:column; }
+.connect-row{
+  display:flex; align-items:center; justify-content:space-between; gap:16px;
+  padding:16px 22px; border-bottom:1px solid var(--line-soft);
+  transition:background .28s, padding-left .35s var(--ease-out);
+}
+.connect-row:last-child{ border-bottom:0; }
+.connect-row:hover{ background:rgba(145,188,237,.08); padding-left:28px; }
+.connect-row-label{
+  font-size:10px; letter-spacing:.18em; text-transform:uppercase; color:var(--muted);
+  display:block; margin-bottom:3px;
+}
+.connect-row-val{
+  font-size:14px; color:var(--bone); letter-spacing:-.01em; word-break:break-word;
+}
+.connect-row-ar{
+  font-size:16px; color:#91bced; flex:0 0 auto;
+  transition:transform .3s var(--ease-out), color .3s;
+}
+.connect-row:hover .connect-row-ar{ transform:translate3d(3px,-3px,0); color:var(--bone); }
+.connect-panel-foot{
+  display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;
+  padding:13px 22px; background:rgba(4,7,11,.72); border-top:1px solid var(--line-soft);
+  font-size:11px; color:#8b9790;
+}
+@media (max-width:980px){
+  body[data-layout-gallery="b"] .cards{ grid-template-columns:1fr; }
+  .connect-grid{ grid-template-columns:1fr; gap:28px; }
+}
 
 /* — footer B · manifesto: the statement leads, the navigation becomes a
      compact ruled index beneath it. */
@@ -688,7 +751,7 @@ body[data-layout-footer="b"] .foot-base span:last-child{ text-align:right; }
    its own, since every stage it holds is position:fixed to the viewport */
 #fg-sky{
   position:fixed; left:0; top:0; width:0; height:0;
-  z-index:52; pointer-events:none;
+  z-index:5; pointer-events:none;
 }
 .sec > *:not(.fg), .foot > *:not(.fg){ position:relative; z-index:2; }
 .fg-el{ position:absolute; display:block; opacity:0; }
@@ -857,11 +920,11 @@ body[data-layout-footer="b"] .foot-base span:last-child{ text-align:right; }
   body[data-layout-curriculum="b"] .les:nth-child(n){ grid-column:auto; min-height:0; padding:20px; }
   body[data-layout-curriculum="b"] .les:hover{ padding-left:20px; }
 
-  body[data-layout-closing="b"] .fin{ display:flex; align-items:center; text-align:center; gap:0; }
-  body[data-layout-closing="b"] .fin .eyebrow{ margin:0 0 26px; }
-  body[data-layout-closing="b"] .fin h2{ writing-mode:horizontal-tb; font-size:clamp(38px,7.4vw,124px); }
-  body[data-layout-closing="b"] .fin p{ margin:26px auto 0; }
-  body[data-layout-closing="b"] .fin .cta{ margin-top:40px; }
+  body[data-layout-closing="b"] .fin{ display:block; text-align:left; }
+  body[data-layout-closing="b"] .fin .eyebrow{ margin:0; }
+  body[data-layout-closing="b"] .fin h2{ writing-mode:horizontal-tb; font-size:clamp(32px,8vw,48px); }
+  body[data-layout-closing="b"] .fin .connect-lead p{ margin:18px 0 0; }
+  body[data-layout-closing="b"] .fin .cta{ margin-top:0; }
 
   body[data-layout-footer="b"] .foot-grid{ grid-template-columns:1fr; }
   body[data-layout-footer="b"] .foot-brand{ grid-column:auto; grid-template-columns:minmax(0,1fr); row-gap:16px; }
@@ -1112,13 +1175,71 @@ body[data-layout-footer="b"] .foot-base span:last-child{ text-align:right; }
       <img src="secret-pathways-assets/foreground/png/sakura-branch.webp" alt="" width="1536" height="1024" loading="lazy" decoding="async">
     </span>
   </div>
-  <div class="eyebrow" data-rv="fade">Chapter 04 — Let's Connect</div>
-  <h2 class="display" data-rv="up">Have an opportunity or project in mind?</h2>
-  <p class="body-lg" data-rv="up">For software engineering roles, full-stack opportunities, or discussions on scalable systems and algorithms — I’d love to hear from you.</p>
-  <a class="cta" href="mailto:akhtarzamaan997@gmail.com" data-rv="fade" data-cursor>
-    <i></i><span>Start a conversation</span>
-    <svg viewBox="0 0 14 14" fill="none" width="13" height="13"><path d="M3 11 11 3M5 3h6v6" stroke="#dfe7e0" stroke-width="1.3"/></svg>
-  </a>
+  <div class="sec-head" data-rv="fade">
+    <span class="k"><b>04</b> — Let's Connect</span><span class="rule"></span><span class="k">CONNECT</span>
+  </div>
+  <div class="connect-grid">
+    <div class="connect-lead">
+      <div class="connect-status" data-rv="fade"><i></i>Open to SWE Roles &amp; Collaborations · Kolkata / Remote</div>
+      <h2 class="display" data-rv="up">Have an opportunity or project in mind?</h2>
+      <p class="body-lg" data-rv="up">For software engineering roles, full-stack systems, Web3 smart contracts, or Agentic AI &amp; MCP infrastructure — I’d love to build with you.</p>
+      <div class="connect-actions" data-rv="fade">
+        <a class="cta" href="mailto:akhtarzamaan997@gmail.com?subject=Engineering%20Opportunity%20%E2%80%94%20Mohd%20Zamaan%20Akhtar" data-cursor>
+          <i></i><span>Start a conversation</span>
+          <svg viewBox="0 0 14 14" fill="none" width="13" height="13"><path d="M3 11 11 3M5 3h6v6" stroke="#dfe7e0" stroke-width="1.3"/></svg>
+        </a>
+        <button type="button" class="cta-secondary" id="copy-email" data-email="akhtarzamaan997@gmail.com" data-cursor>Copy email</button>
+        <a class="cta-secondary" href="work.html" data-library data-cursor>3D Library ↗</a>
+      </div>
+    </div>
+    <div class="connect-panel" data-rv="up">
+      <div class="connect-panel-head">
+        <span>Direct Channels</span>
+        <b>Mohd Zamaan Akhtar</b>
+      </div>
+      <div class="connect-list">
+        <a class="connect-row" href="mailto:akhtarzamaan997@gmail.com" data-cursor>
+          <div>
+            <span class="connect-row-label">Email</span>
+            <span class="connect-row-val">akhtarzamaan997@gmail.com</span>
+          </div>
+          <span class="connect-row-ar">↗</span>
+        </a>
+        <a class="connect-row" href="https://github.com/zamaan-ai" target="_blank" rel="noopener noreferrer" data-cursor>
+          <div>
+            <span class="connect-row-label">GitHub</span>
+            <span class="connect-row-val">github.com/zamaan-ai</span>
+          </div>
+          <span class="connect-row-ar">↗</span>
+        </a>
+        <a class="connect-row" href="https://www.linkedin.com/in/mohd-zamaan-akhtar/" target="_blank" rel="noopener noreferrer" data-cursor>
+          <div>
+            <span class="connect-row-label">LinkedIn</span>
+            <span class="connect-row-val">linkedin.com/in/mohd-zamaan-akhtar</span>
+          </div>
+          <span class="connect-row-ar">↗</span>
+        </a>
+        <a class="connect-row" href="https://leetcode.com/u/zamaan-akhtar/" target="_blank" rel="noopener noreferrer" data-cursor>
+          <div>
+            <span class="connect-row-label">LeetCode</span>
+            <span class="connect-row-val">leetcode.com/u/zamaan-akhtar</span>
+          </div>
+          <span class="connect-row-ar">↗</span>
+        </a>
+        <a class="connect-row" href="tel:+919808821376" data-cursor>
+          <div>
+            <span class="connect-row-label">Phone</span>
+            <span class="connect-row-val">+91 9808821376</span>
+          </div>
+          <span class="connect-row-ar">↗</span>
+        </a>
+      </div>
+      <div class="connect-panel-foot">
+        <span>Response &lt; 24h · IST (UTC+5:30)</span>
+        <span>MAKAUT · Class of 2028</span>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- ============================================================ footer -->
@@ -3823,6 +3944,7 @@ function clothPlate(img, w, h) {
 function buildCardCloth() {
   if (COARSE) return;                     /* no pointer to brush it with */
   $$('.cards .card-fr').forEach(fr => {
+    if (fr.querySelector('img')) return;  /* SVG/image previews stay crisp without WebGL cloth overhead */
     const url = (getComputedStyle(fr).backgroundImage.match(/url\(["']?([^"')]+)/) || [])[1];
     if (!url) return;
     const img = new Image();
@@ -3916,7 +4038,7 @@ function initPost() {
   if (!WANT_POST) return;
   const w = renderer.domElement.width, h = renderer.domElement.height;
   const O = { minFilter: THREE.LinearFilter, magFilter: THREE.LinearFilter, type: THREE.HalfFloatType, depthBuffer: false, stencilBuffer: false };
-  POST.scene = new THREE.WebGLRenderTarget(w, h, Object.assign({}, O, { depthBuffer: true, samples: LOW ? 0 : 2 }));
+  POST.scene = new THREE.WebGLRenderTarget(w, h, Object.assign({}, O, { depthBuffer: true, samples: 0 }));
   let lw = Math.max(2, w >> 1), lh = Math.max(2, h >> 1);
   const N = 4;
   for (let i = 0; i < N; i++) {
@@ -4129,7 +4251,7 @@ function wireReveals() {
     const key = el.parentElement;
     const arr = groups.get(key) || []; arr.push(el); groups.set(key, arr);
   });
-  groups.forEach(arr => arr.forEach((el, i) => el.dataset.rvd = i * 85));
+  groups.forEach(arr => arr.forEach((el, i) => el.dataset.rvd = Math.min(i * 55, 220)));
   const io = new IntersectionObserver(es => {
     es.forEach(e => {
       if (!e.isIntersecting) return;
@@ -4137,7 +4259,7 @@ function wireReveals() {
       const d = parseFloat(e.target.dataset.rvd || 0);
       setTimeout(() => e.target.classList.add('rv-in'), REDUCE ? 0 : d);
     });
-  }, { rootMargin: '0px 0px -10% 0px', threshold: .04 });
+  }, { rootMargin: '80px 0px -2% 0px', threshold: .01 });
   items.forEach(el => { if (!el.closest('#hero')) io.observe(el); });
 }
 
@@ -4376,14 +4498,40 @@ function wireNav() {
 
 function wireFocus() {
   const set = i => { RIG.focus = i; };
+  const chipTargets = ['#gate', '#pathways', '#lessons', '#eternity'];
   $$('[data-chip]').forEach(el => {
     el.addEventListener('mouseenter', () => { set(+el.dataset.chip); $$('[data-chip]').forEach(o => o.classList.toggle('on', o === el)); });
     el.addEventListener('mouseleave', () => { set(-1); el.classList.remove('on'); });
+    el.addEventListener('click', () => {
+      const target = document.querySelector(chipTargets[+el.dataset.chip]);
+      if (target) scrollTo({ top: target.offsetTop - 40, behavior: REDUCE ? 'auto' : 'smooth' });
+    });
   });
   $$('[data-les]').forEach(el => {
     el.addEventListener('mouseenter', () => set(+el.dataset.les % 4));
     el.addEventListener('mouseleave', () => set(-1));
   });
+  const copyBtn = $('#copy-email');
+  if (copyBtn) {
+    let copyTimer = 0;
+    copyBtn.addEventListener('click', () => {
+      const email = copyBtn.dataset.email || 'akhtarzamaan997@gmail.com';
+      const mark = () => {
+        copyBtn.textContent = 'Copied ✓';
+        copyBtn.classList.add('is-copied');
+        clearTimeout(copyTimer);
+        copyTimer = setTimeout(() => {
+          copyBtn.textContent = 'Copy email';
+          copyBtn.classList.remove('is-copied');
+        }, 2200);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(mark, () => { window.location.href = 'mailto:' + email; });
+      } else {
+        window.location.href = 'mailto:' + email;
+      }
+    });
+  }
 }
 
 function wireCursor() {
@@ -4565,10 +4713,6 @@ function resize() {
     POST.comp.uniforms.uRes.value.set(pw, ph);
     let lw = Math.max(2, pw >> 1), lh = Math.max(2, ph >> 1);
     POST.levels.forEach(L => { L.a.setSize(lw, lh); L.b.setSize(lw, lh); L.w = lw; L.h = lh; lw = Math.max(2, lw >> 1); lh = Math.max(2, lh >> 1); });
-  }
-  /* Disable heavy MSAA resolve on half-float post target for smoother 60fps */
-  if (POST.scene && POST.scene.samples !== 0) {
-    POST.scene.samples = 0; POST.scene.dispose();
   }
   CARDS.forEach(C => { C.dirty = true; });
   if (WANT_SHADOW && WORLD.key) WORLD.key.shadow.needsUpdate = true;
